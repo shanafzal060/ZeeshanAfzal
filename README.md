@@ -13,7 +13,6 @@ Crafting pixel-perfect, responsive user interfaces with modern web technologies.
   <img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" title="Vue.js" height="40" />
   <img src="https://skillicons.dev/icons?i=nuxtjs" alt="Nuxt.js" title="Nuxt.js" height="40" />
   <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" height="40" />
-  <img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" height="40" />
 </div>
 
 ### **UI Libraries & Styling**
@@ -85,6 +84,7 @@ Crafting pixel-perfect, responsive user interfaces with modern web technologies.
 - 🌱 **Advanced TypeScript** patterns
 - 👯 **Open-source contributions** to Vue/Nuxt ecosystem
 - 🤔 **Performance optimization** techniques
+- 🚀 **Building RESTful APIs** with Node.js & Express
 
 ---
 
@@ -96,8 +96,8 @@ Crafting pixel-perfect, responsive user interfaces with modern web technologies.
   const developer = {
     name: "Zeeshan Afzal",
     role: "Frontend Developer",
-    passions: ["UI/UX Design", "Performance", "Open Source"],
+    passions: ["UI/UX Design", "Performance", "Open Source", "Backend Integration"],
     coffeeConsumption: "∞ cups/day",
-    currentStack: "Vue 3 + TypeScript + Vite",
+    currentStack: "Vue 3 + TypeScript + Node.js + Express",
     motto: "Write clean code, drink clean coffee ☕"
   };
